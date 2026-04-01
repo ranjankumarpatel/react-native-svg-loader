@@ -31,7 +31,7 @@
   },
   "homepage": "https://github.com/unimonkiez/react-native-svg-loader#readme",
   "dependencies": {
-    "xmldom": "^0.1.27"
+    "xmldom": "^0.6.0"
   },
   "peerDependencies": {
     "prop-types": "*",
